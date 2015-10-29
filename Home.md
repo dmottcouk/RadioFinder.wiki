@@ -40,7 +40,9 @@ b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
         HttpURLConnection urlConnection = (HttpURLConnection) url2.openConnection();
         InputStream in = new BufferedInputStream(urlConnection.getInputStream());
 
+# Screenshots
 
+![](Doc/Detailscreen.png)
 
 
 
