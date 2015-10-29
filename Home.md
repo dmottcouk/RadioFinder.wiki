@@ -25,7 +25,7 @@ Technical details
 Technique used is an XMLPullParser for URL
 http://www.bbc.co.uk/programmes/genres/music/
 
-Changes for SDK 23
+# Changes for SDK 23
 
 a) using compatibility library - public class MainActivity extends AppCompatActivity
 b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
