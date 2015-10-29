@@ -41,6 +41,6 @@ b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
         InputStream in = new BufferedInputStream(urlConnection.getInputStream());
 
 
-![](Doc/Topscreen.png)
+
 
 
