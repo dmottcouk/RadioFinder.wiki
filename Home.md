@@ -42,7 +42,7 @@ b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
 
 # Screenshots
 
-
+![alt text](Doc/Topscreen.png "Top screen")
 
 
 
