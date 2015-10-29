@@ -27,7 +27,8 @@ http://www.bbc.co.uk/programmes/genres/music/
 
 # Changes for SDK 23
 
-a) using compatibility library - public class MainActivity extends AppCompatActivity </br>
+a) using compatibility library - public class MainActivity extends AppCompatActivity
+ 
 b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
 
 //DefaultHttpClient client = new DefaultHttpClient();
