@@ -1,4 +1,4 @@
-Description
+# Description
 
 This is a updated (For Android 6 / SDK 23) version of the program which allows you to search the BBC radio listings by Genre
 
@@ -27,7 +27,7 @@ http://www.bbc.co.uk/programmes/genres/music/
 
 # Changes for SDK 23
 
-a) using compatibility library - public class MainActivity extends AppCompatActivity
+a) using compatibility library - public class MainActivity extends AppCompatActivity </br>
 b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
 
 //DefaultHttpClient client = new DefaultHttpClient();
