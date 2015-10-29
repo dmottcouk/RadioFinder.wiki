@@ -1,4 +1,4 @@
-![Topscreen](https://github.com/dmottcouk/RadioFinder.wiki.git/Doc/Topscreen.png)# Description
+# Description
 
 This is a updated (For Android 6 / SDK 23) version of the program which allows you to search the BBC radio listings by Genre
 
@@ -42,7 +42,7 @@ b) Replace the apache HttpGet with HttpURLConnection to get the inputstream
 
 # Screenshots
 
-![alt text](Doc/Topscreen.png "Top screen")
+
 
 
 
